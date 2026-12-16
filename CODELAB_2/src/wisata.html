@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelajah Wisata Bima - Pesona Bima</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="wisata.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Pesona<span>Bima.</span></a>
+
+            <button id="menuToggle" class="menu-toggle"
+                aria-label="Buka menu navigasi"
+                aria-expanded="false">☰</button>
+
+            <ul id="navMenu" class="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="index.html#destinasi">Destinasi</a></li>
+                <li><a href="wisata.html">Jelajah Wisata</a></li>
+                <li><a href="index.html#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="api-hero">
+            <p class="eyebrow">Jelajahi Lebih Jauh</p>
+            <h1>Informasi Wisata <span>Bima</span></h1>
+            <p>
+                Cari artikel tentang Bima dan destinasi wisata di sekitarnya
+                melalui data dari Wikipedia.
+            </p>
+        </section>
+
+        <section class="section api-section">
+            <div class="search-box">
+                <label for="searchInput">Cari informasi wisata</label>
+                <input type="search" id="searchInput"
+                    placeholder="Contoh: Pantai, Bima, Tambora...">
+            </div>
+
+            <p id="loadingMessage" class="status-message" role="status">
+                Sedang mengambil data wisata...
+            </p>
+
+            <p id="errorMessage" class="status-message error" role="alert" hidden>
+            </p>
+
+            <p id="resultCount" class="result-count"></p>
+
+            <div id="tourismGrid" class="destination-grid"></div>
+
+            <p id="emptyMessage" class="status-message" hidden>
+                Data tidak ditemukan. Coba kata kunci yang lain.
+            </p>
+
+            <div class="center">
+                <a href="index.html" class="btn">Kembali ke Beranda</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Pesona Bima | Mengenal Keindahan Bima</p>
+    </footer>
+</body>
+</html>
