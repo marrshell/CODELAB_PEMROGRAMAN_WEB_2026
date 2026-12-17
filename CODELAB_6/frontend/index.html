@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Perpustakaan — Codelab Modul 6</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <h1>Perpustakaan Digital</h1>
+            <p class="subtitle">Katalog buku perpustakaan</p>
+        </div>
+    </header>
+
+    <main class="container layout">
+        <section class="card form-card" aria-labelledby="form-heading">
+            <h2 id="form-heading">Tambah Buku Baru</h2>
+
+            <div id="form-status" class="status-banner" role="status" aria-live="polite" hidden></div>
+
+            <form id="book-form" novalidate>
+                <div class="form-group">
+                    <label for="title">Judul Buku</label>
+                    <input
+                        type="text"
+                        id="title"
+                        name="title"
+                        placeholder="Masukkan judul buku"
+                        autocomplete="off"
+                    >
+                    <small id="error-title" class="field-error" aria-live="polite"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="author">Nama Penulis</label>
+                    <input
+                        type="text"
+                        id="author"
+                        name="author"
+                        placeholder="Masukkan nama penulis"
+                        autocomplete="off"
+                    >
+                    <small id="error-author" class="field-error" aria-live="polite"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="stock">Jumlah Buku</label>
+                    <input
+                        type="number"
+                        id="stock"
+                        name="stock"
+                        min="1"
+                        step="1"
+                        placeholder="Masukkan jumlah buku"
+                        autocomplete="off"
+                    >
+                    <small id="error-stock" class="field-error" aria-live="polite"></small>
+                </div>
+
+                <button type="submit" id="submit-btn" class="btn btn-primary">
+                    Simpan Buku
+                </button>
+            </form>
+        </section>
+
+        <section class="card catalog-card" aria-labelledby="catalog-heading">
+            <div class="catalog-header">
+                <div>
+                    <h2 id="catalog-heading">Katalog Buku</h2>
+                </div>
+                <div class="catalog-actions">
+                    <span id="book-count" class="count-badge">0 buku</span>
+                    <button type="button" id="refresh-btn" class="btn btn-secondary">
+                        Muat Ulang
+                    </button>
+                </div>
+            </div>
+
+            <div id="book-list" class="book-list" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
